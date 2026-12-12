@@ -37,6 +37,18 @@ describe('transport catalog', () => {
     expect(body.stops[0]).toMatchObject({ lat: null, coordinateStatus: 'needs_review' });
   });
 
+  it('withholds R4 Sai Mandir (implausible OSM match / reversal)', async () => {
+    const { body } = await request(app).get('/stops?q=Sai Mandir').expect(200);
+    const sai = body.stops.find((s: any) => s.name === 'Sai Mandir');
+    expect(sai).toMatchObject({ lat: null, lon: null, coordinateStatus: 'needs_review' });
+  });
+
+  it('withholds R5 University Library (implausible OSM match / reversal)', async () => {
+    const { body } = await request(app).get('/stops?q=University Library').expect(200);
+    const uni = body.stops.find((s: any) => s.name === 'University Library');
+    expect(uni).toMatchObject({ lat: null, lon: null, coordinateStatus: 'needs_review' });
+  });
+
   it('shares a stop across routes only where identity is certain', async () => {
     const morris = (await request(app).get('/stops?q=Morris College')).body.stops;
     expect(morris).toHaveLength(1);
