@@ -1,5 +1,5 @@
 # TransitPulse
-Source of truth: docs/SCOPE.md (exported from Notion). Read it before any task.
+Source of truth: docs/SCOPE.md (edited in this repo first; copy changes to Notion afterwards). Read it before any task.
 Stack: Node 20, TypeScript, Express, PostgreSQL 16 + PostGIS, Socket.IO, Zod, Vitest.
 
 ## Scope rules
