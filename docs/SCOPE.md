@@ -886,3 +886,23 @@ This section records what exists in the repository. It does not approve any prop
 **ETA:** provisional. Straight-line distance times 1.3 between stops with coordinates, no traffic, method `fallback`, until verified `route_shapes` exist.
 
 **Not built yet:** `route_shapes` import, passenger-side offline ETA, driver SQLite queue and sync manager, the Driver app and the Passenger app.
+
+## 24. Decisions and data findings (added 2026-12-12; edited directly in this file)
+
+**Confirmed by the project owner**
+- Morris College T-Point (end of R1, start of R4) is one physical stop.
+- The ETA model is being built by another team member. This project integrates it and does not build it. The provisional ETA in the backend is a placeholder until then.
+
+**Not yet confirmed**
+- Liberty Chowk (R1) = Liberty Square (R2): seeded as one stop by an alias in server/seeds/seed-lib.ts. Needs verification.
+
+**Coordinates withheld (stored as NULL, coordinate_status needs_review)**
+- Sahara City (R4), Balaji Nagar (R5): geocoded points were 6 to 9 km off the route.
+- Sai Mandir (R4): geocoder matched Shri Sai Mandir, Beltarodi, about 5 km south of where the route needs it.
+- University Library (R5): geocoded point is about 4.5 km from both neighbouring stops, which are 1.2 km apart. The real university library is about 6 km from Jhansi Rani Chowk. No coordinate fits.
+- Dharampeth College (R5): approximate only. The pin is on the college campus, not on a road. The notebook name at this position is "Subhash Dharampeth Chowk", which needs checking.
+
+**Known data gaps**
+- Only 33 of 94 route-stop rows have coordinates. All 30 coordinates in the seed come from an OpenStreetMap lookup and are unverified.
+- Seed spellings differ from the notebook for several stops (Pagal Khana vs Payal Khana, Farid Nagar vs Faid Nagar, Indoor vs Indora Stadium, Khairee vs Khaire Village).
+- The seed script never clears an existing coordinate. A stop that becomes withheld in code keeps its old location in a database that was already seeded.
