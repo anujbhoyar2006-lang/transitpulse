@@ -893,9 +893,8 @@ This section records what exists in the repository. It does not approve any prop
 - Morris College T-Point (end of R1, start of R4) is one physical stop.
 - The ETA model is being built by another team member. This project integrates it and does not build it. The provisional ETA in the backend is a placeholder until then.
 - Route direction (decided 2026-12-12): each route is modelled in one direction only, as listed in the notebook. Return trips are out of scope until return stop lists are supplied. The database and code are unchanged; the route_shapes direction column stays but only the forward direction is used.
-
-**Not yet confirmed**
-- Liberty Chowk (R1) = Liberty Square (R2): seeded as one stop by an alias in server/seeds/seed-lib.ts. Needs verification.
+- Liberty Chowk (R1) and Liberty Square (R2) are one physical stop, confirmed on a map on 2026-12-12.
+- Liberty stop coordinates 21.15901657, 79.07947588 were measured by the project owner on Google Maps. The earlier geocoder point was about 200 m away. The seed has no "verified" status for stops, so coordinate_status stays unverified in the database even though this one was hand-checked.
 
 **Coordinates withheld (stored as NULL, coordinate_status needs_review)**
 - Sahara City (R4), Balaji Nagar (R5): geocoded points were 6 to 9 km off the route.
