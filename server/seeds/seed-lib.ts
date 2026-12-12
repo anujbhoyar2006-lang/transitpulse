@@ -20,6 +20,8 @@ const SEPARATE_PER_ROUTE = new Set(['rajiv nagar']);
 const SUSPECT_COORDS: Record<string, string> = {
   'R5|balaji nagar': 'OSM match is ~9 km east of the Hingna-bound corridor (matched a school in Jawahar Nagar)',
   'R4|sahara city': 'OSM match is a generic city-level point, ~6 km from the previous stop',
+  'R4|sai mandir': 'OSM match is ~5 km south of the Wardha Road corridor, causing a route reversal back to Jaiprakash Nagar',
+  'R5|university library': 'OSM match is ~4.7 km NW on Seminary Hills, causing a sharp route reversal back to North Ambazari Road',
 };
 
 export interface SeedReport { routes: number; stops: number; routeStops: number; withCoords: number; warnings: string[] }
