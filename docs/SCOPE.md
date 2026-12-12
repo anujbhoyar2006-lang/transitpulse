@@ -892,6 +892,7 @@ This section records what exists in the repository. It does not approve any prop
 **Confirmed by the project owner**
 - Morris College T-Point (end of R1, start of R4) is one physical stop.
 - The ETA model is being built by another team member. This project integrates it and does not build it. The provisional ETA in the backend is a placeholder until then.
+- Route direction (decided 2026-12-12): each route is modelled in one direction only, as listed in the notebook. Return trips are out of scope until return stop lists are supplied. The database and code are unchanged; the route_shapes direction column stays but only the forward direction is used.
 
 **Not yet confirmed**
 - Liberty Chowk (R1) = Liberty Square (R2): seeded as one stop by an alias in server/seeds/seed-lib.ts. Needs verification.
