@@ -49,6 +49,8 @@ This is a hand-drawn schematic, not a surveyed map. It does not provide coordina
 
 ### B. Route lists transcribed from the notebook
 
+> **Superseded on 2026-12-12:** these notebook lists are kept as history. The route source is now new_routes_spreadsheet.xlsx (section 26), which removed seven stops and renamed several. The spellings below were corrected against the notebook photos.
+
 The lists below preserve the order shown in the notebook. Spellings that are difficult to read are marked for verification rather than silently corrected.
 
 #### Route 1
@@ -855,6 +857,8 @@ Do not begin with ETA or realtime map animation before the trip/GPS data pipelin
 
 ## 23. Implementation status (added 2026-12-11; not a Notion-confirmed decision)
 
+> **Superseded on 2026-12-12:** the counts and withheld stops below describe the old notebook seed. Current data (section 26): 4 routes, 85 stops, 87 route-stop rows, 81 with coordinates.
+
 This section records what exists in the repository. It does not approve any proposal above.
 
 **Built and verified locally (26 of 26 tests passing):**
@@ -888,6 +892,8 @@ This section records what exists in the repository. It does not approve any prop
 **Not built yet:** `route_shapes` import, passenger-side offline ETA, driver SQLite queue and sync manager, the Driver app and the Passenger app.
 
 ## 24. Decisions and data findings (added 2026-12-12; edited directly in this file)
+
+> **Partly superseded on 2026-12-12:** section 26 replaces the data counts and the withheld-stop list. The decisions on route direction, Liberty and Morris College still stand.
 
 **Confirmed by the project owner**
 - Morris College T-Point (end of R1, start of R4) is one physical stop.
