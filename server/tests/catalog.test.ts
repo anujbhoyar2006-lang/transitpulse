@@ -49,6 +49,14 @@ describe('transport catalog', () => {
     expect(uni).toMatchObject({ lat: null, lon: null, coordinateStatus: 'needs_review' });
   });
 
+    it('uses the owner-verified coordinates for the merged Liberty stop', async () => {
+    const { body } = await request(app).get('/stops?q=Liberty').expect(200);
+    const liberty = body.stops.filter((s: any) => /liberty/i.test(s.name));
+    expect(liberty).toHaveLength(1);
+    expect(liberty[0].lat).toBeCloseTo(21.15901657, 6);
+    expect(liberty[0].lon).toBeCloseTo(79.07947588, 6);
+  });
+
   it('shares a stop across routes only where identity is certain', async () => {
     const morris = (await request(app).get('/stops?q=Morris College')).body.stops;
     expect(morris).toHaveLength(1);
@@ -59,7 +67,7 @@ describe('transport catalog', () => {
   });
 
   it('finds nearby stops with PostGIS', async () => {
-    const { body } = await request(app).get('/stops/nearby?lat=21.1571&lon=79.0797&radius=300').expect(200);
+    const { body } = await request(app).get('/stops/nearby?lat=21.1590&lon=79.0795&radius=300').expect(200);
     expect(body.stops[0].name).toMatch(/Liberty/);
     expect(body.stops[0].distanceM).toBeLessThan(50);
   });
