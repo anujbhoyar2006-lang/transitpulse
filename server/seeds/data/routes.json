@@ -3,162 +3,121 @@
   {
    "seq": 1,
    "name": "Koradi Naka",
-   "lat": 21.2074849,
-   "lon": 79.0731558,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Koradi Naka, Shambhu Nagar, Nagpur, Maharashtra 441111, India",
-   "reviewFlag": null
+   "lat": 21.2076316,
+   "lon": 79.077252,
+   "osmMatch": "Koradi Naka, Nagpur Saoner Road, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440030, India"
   },
   {
    "seq": 2,
-   "name": "Wax Cooler Chowk",
-   "lat": 21.1989993,
-   "lon": 79.07854189999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Wax Cooler Chowk, Shambhu Nagar, Nagpur, Maharashtra 440030",
-   "reviewFlag": null
+   "name": "Wox Cooler",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 3,
-   "name": "Baba Farid Nagar",
-   "lat": 21.1943275,
-   "lon": 79.078516,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Baba Farid Nagar, Zingabai Takli, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "name": "Farid Nagar",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 4,
-   "name": "Faras bus stop",
-   "lat": 21.19188,
-   "lon": 79.07834059999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "9, Godhani Road, Zingabai Takli, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "name": "Railway Crossing 1",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 5,
-   "name": "Mankapur Ring Road",
-   "lat": 21.1877222,
-   "lon": 79.079059,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Mankapur Ring Rd, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Faras Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 6,
-   "name": "Indoor Stadium Mankapur",
-   "lat": 21.187724,
-   "lon": 79.079488,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Indoor Stadium Mankapur, New Mankapur, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "name": "Mankapur Ring Road",
+   "lat": 21.1851037,
+   "lon": 79.0753256,
+   "osmMatch": "132/33/11 kV Mankapur s/s, Inner Ring Road, P & T colony, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440030, India"
   },
   {
    "seq": 7,
-   "name": "Nelson Square",
-   "lat": 21.176539,
-   "lon": 79.079723,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Nelson Square, Police Line Takli, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "name": "Indoor Stadium Mankapur",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 8,
-   "name": "Pagal Khana Square",
-   "lat": 21.1746838,
-   "lon": 79.07935619999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Pagal Khana Square, Chitnavis Nagar, Byramji Town, Nagpur, Maharashtra 440013, India",
-   "reviewFlag": null
+   "name": "Nelson Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 9,
-   "name": "Chhaoni Chowk",
-   "lat": 21.1695216,
-   "lon": 79.079349,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Chhaoni Chowk Bus Stop, Koradi Rd, Near Chhaoni Masjid, Rajnagar, Nagpur, Maharashtra 440013, India",
-   "reviewFlag": null
+   "name": "Pagal Khana Chowk",
+   "lat": 21.1753263,
+   "lon": 79.0792811,
+   "osmMatch": "Pagal Khana Chowk, Koradi Road, Raj Nagar, Seminary Hills, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440029, India"
   },
   {
    "seq": 10,
-   "name": "Anjuman college",
-   "lat": 21.1651333,
-   "lon": 79.0808737,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "538J+385, Mangalwari Bazar Rd, Sadar, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": null
+   "name": "Sardar Chhaoni Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 11,
-   "name": "Moti Mahal",
+   "name": "Sadar Anjuman",
    "lat": null,
    "lon": null,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Nagpur, Maharashtra, India",
-   "reviewFlag": "partial_match"
+   "osmMatch": null
   },
   {
    "seq": 12,
-   "name": "Liberty Chowk",
-   "lat": 21.15901657,
-   "lon": 79.07947588,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Liberty Chowk, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": null
+   "name": "Moti Mahal",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 13,
-   "name": "Kasturchand Park",
-   "lat": 21.1538632,
-   "lon": 79.0825114,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Kasturchand Park, 44, Kingsway Rd, near Kasturchand Park, Mohan Nagar, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": null
+   "name": "Liberty Chowk",
+   "lat": 21.15901657,
+   "lon": 79.07947588,
+   "osmMatch": "Liberty Square, Koradi Road, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440001, India"
   },
   {
    "seq": 14,
-   "name": "RBI Square",
-   "lat": 21.1529915,
-   "lon": 79.080759,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "RBI Square, Civil Lines, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": "partial_match"
+   "name": "Kasturchand Park",
+   "lat": 21.1543646,
+   "lon": 79.081477,
+   "osmMatch": "Kasturchand Park, NH53, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440001, India"
   },
   {
    "seq": 15,
-   "name": "Zero Mile Square",
-   "lat": 21.1496147,
-   "lon": 79.0807633,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Zero Mile Square, Civil Lines, Nagpur, Maharashtra 440001",
-   "reviewFlag": null
+   "name": "RBI Chowk",
+   "lat": 21.1526445,
+   "lon": 79.0809738,
+   "osmMatch": "RBI Square, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440001, India"
   },
   {
    "seq": 16,
+   "name": "Zero Mile Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
+  },
+  {
+   "seq": 17,
    "name": "Morris College T Point",
-   "lat": 21.1469776,
-   "lon": 79.08150959999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Morris College T Point, Sitabuldi, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   }
  ],
  "R2": [
@@ -167,714 +126,543 @@
    "name": "Liberty Square",
    "lat": 21.15901657,
    "lon": 79.07947588,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Shop No.112, Servey No.101, Sheet No. 199, Empress City Mall, Mauza, Near Gandhi Sagar Lake, Cotton Market, Empress City, Nagpur, Maharashtra 440018, India",
-   "reviewFlag": "partial_match"
+   "osmMatch": "Liberty Square, Koradi Road, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440001, India"
   },
   {
    "seq": 2,
-   "name": "Gaddigodam Square",
-   "lat": 21.161484,
-   "lon": 79.08697,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Gaddigodam Square Metro Station, Gaddigodam Chowk, Mohan Nagar, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": "partial_match"
+   "name": "LIC Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 3,
-   "name": "Gurudwara Kamptee Rd",
-   "lat": 21.165343,
-   "lon": 79.08897,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Kamptee Rd & Gurudwara Rd, Bank Colony, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": null
+   "name": "Gaddigodam",
+   "lat": 21.161297,
+   "lon": 79.083725,
+   "osmMatch": "Gaddigodam Dispensary, LIC- Automotive Double Decker Flyover, Model Town, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440001, India"
   },
   {
    "seq": 4,
-   "name": "Kadvi Chowk",
-   "lat": 21.1679191,
-   "lon": 79.0908953,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Kadbi Chowk, Nagpur, Maharashtra 440014, India",
-   "reviewFlag": null
+   "name": "Gurudwara Kamptee Rd",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 5,
-   "name": "Bezonbagh",
-   "lat": 21.1741515,
-   "lon": 79.09486629999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Bezonbagh, Nagpur, Maharashtra 440014, India",
-   "reviewFlag": null
+   "name": "Sai Mandir Clark Town",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 6,
-   "name": "10 No. Puliya, Lashkari bagh",
-   "lat": 21.1693691,
-   "lon": 79.0972615,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "10 No Puliya, 495, Lashkari Bagh Rd, Lashkari Bagh, Nagpur, Maharashtra 440017, India",
-   "reviewFlag": null
+   "name": "Kadvi Chowk",
+   "lat": 21.1686674,
+   "lon": 79.0924243,
+   "osmMatch": "Kadvi Square, LIC- Automotive Double Decker Flyover, Model Town, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440004, India"
   },
   {
    "seq": 7,
-   "name": "Indora Chowk",
-   "lat": 21.1712956,
-   "lon": 79.09760179999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Near Indora Chowk, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Bezonbagh",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 8,
-   "name": "Lal Gudam chowk",
-   "lat": 21.1775009,
-   "lon": 79.1061167,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "54G4+WCR Lal gudam chowk, Kamptee Rd, Vaishali Nagar, Teka Naka, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": null
+   "name": "10 No. Puliya",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 9,
-   "name": "Teka Naka",
-   "lat": 21.1769732,
-   "lon": 79.1071584,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Teka Naka, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Indora Chowk",
+   "lat": 21.1736873,
+   "lon": 79.1007283,
+   "osmMatch": "Indora Square, LIC- Automotive Double Decker Flyover, Model Town, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440004, India"
   },
   {
    "seq": 10,
-   "name": "Automotive square",
-   "lat": 21.185865,
-   "lon": 79.119528,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Automotive Square Metro Station, Dixit Nagar, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": null
+   "name": "Lal Godam",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 11,
-   "name": "Pili Nadi",
-   "lat": 21.18788,
-   "lon": 79.1365083,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Pili Nadi, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Teka Naka",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 12,
-   "name": "Uppalwadi",
-   "lat": 21.193478,
-   "lon": 79.130259,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Uppalwadi, Pili Nadi, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": "partial_match"
+   "name": "Automotive Chowk",
+   "lat": 21.1857923,
+   "lon": 79.1195065,
+   "osmMatch": "Automotive Square, LIC- Automotive Double Decker Flyover, Model Town, Mominpura, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440004, India"
   },
   {
    "seq": 13,
-   "name": "Khasala Naka No.2",
-   "lat": 21.1971085,
-   "lon": 79.134948,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Naka No. 2 Bus Stop, Khasala, Bhilgaon, Nagpur, Bhilgaon, Maharashtra 440029, India",
-   "reviewFlag": null
+   "name": "Pioli Nadi",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 14,
-   "name": "Bhilgaon",
-   "lat": 21.1955189,
-   "lon": 79.14370009999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Bhilgaon, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Uppalwadi",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 15,
-   "name": "Naglok",
-   "lat": 21.1986836,
-   "lon": 79.1432825,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "642V+5CX, Kamptee Rd, near Akashwani Tower, Bhilgaon, Maharashtra 440029, India",
-   "reviewFlag": null
+   "name": "Khasara Naka No.2",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 16,
-   "name": "Suman Vihar Bhilgaon",
-   "lat": 21.2047568,
-   "lon": 79.1444465,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Suman Vihar, Bhilgaon, Maharashtra 440029, India",
-   "reviewFlag": null
+   "name": "Bhilgaon",
+   "lat": 21.1945918,
+   "lon": 79.1446989,
+   "osmMatch": "Bhilgaon, Kamptee Taluka, Nagpur, Maharashtra, 441001, India"
   },
   {
    "seq": 17,
-   "name": "Kapilansh Chowk",
-   "lat": 21.205922,
-   "lon": 79.14932,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Chowk, 19, Sai Mandir Rd, 1st Bus Stop, Dattatray Nagar, Ayodhya nagar, Nagpur, Maharashtra 440024, India",
-   "reviewFlag": "partial_match"
+   "name": "Naglok",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 18,
-   "name": "Khairy Village",
-   "lat": 21.216577,
-   "lon": 79.153795,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Khairy, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Suman Vihar Bhilgaon",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
+  },
+  {
+   "seq": 19,
+   "name": "Kapilansh Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
+  },
+  {
+   "seq": 20,
+   "name": "Khairee Village",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   }
  ],
  "R4": [
   {
    "seq": 1,
    "name": "Morris College T Point",
-   "lat": 21.1469776,
-   "lon": 79.08150959999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Morris College T Point, Sitabuldi, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 2,
-   "name": "Moonlight studio",
-   "lat": 21.1439356,
-   "lon": 79.0812212,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Police Station Rd, opp. Sitabuldi, Variety Square, Sitabuldi, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": null
+   "name": "Moonlight",
+   "lat": 21.1439168,
+   "lon": 79.0812287,
+   "osmMatch": "Moonlight Studio, NH53, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440002, India"
   },
   {
    "seq": 3,
-   "name": "Panchasheel talkies square",
-   "lat": 21.1392948,
-   "lon": 79.07929519999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Panchsheel Square 1, Panchshil Chowk, Ramdaspeth, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "name": "Panchasheel Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 4,
    "name": "Dhantoli",
-   "lat": 21.134113,
-   "lon": 79.081608,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Dhantoli, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "lat": 21.1339435,
+   "lon": 79.0805662,
+   "osmMatch": "Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440012, India"
   },
   {
    "seq": 5,
-   "name": "Lokmat square",
-   "lat": 21.134516,
-   "lon": 79.0789811,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Lokmat Square, Ramdaspeth, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "name": "Lokmat Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 6,
    "name": "The Hitavada",
-   "lat": 21.13189,
-   "lon": 79.077388,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "The Hitavada, Gorakshan, Dhantoli, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 7,
    "name": "Rahate Colony",
-   "lat": 21.1298751,
-   "lon": 79.07545069999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Rahate Colony, Dhantoli, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "lat": 21.1273846,
+   "lon": 79.0753978,
+   "osmMatch": "Rahate Colony, Wardha Road, Vasant Nagar, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440020, India"
   },
   {
    "seq": 8,
    "name": "Central Jail Quarters",
-   "lat": 21.124836,
-   "lon": 79.074548,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Central Jail Quarters, Vasant Nagar, Nagpur, Maharashtra 440020, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 9,
-   "name": "Ajni square",
-   "lat": 21.1186167,
-   "lon": 79.0719201,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Ajni Square, Nagpur, Maharashtra 440015, India",
-   "reviewFlag": null
+   "name": "Ajni Chowk",
+   "lat": 21.1182122,
+   "lon": 79.0721071,
+   "osmMatch": "Ajni Square, Wardha Road, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440020, India"
   },
   {
    "seq": 10,
-   "name": "Ajni square Metro Station",
-   "lat": 21.1183044,
-   "lon": 79.07215099999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "401, Nagpur - Chandrapur Rd, Ajni Square, Ramakrishna Nagar, Vivekanand Nagar, Nagpur, Maharashtra 440015, India",
-   "reviewFlag": null
+   "name": "Ajni Metro Station",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 11,
-   "name": "Chhatrapati Shivaji square",
-   "lat": 21.110674,
-   "lon": 79.070188,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "44W3+3H7, Chandrapur - Mul - Nagbhir - Nagpur Hwy, Shree Chatrapati Shivaji Square, Mahal, Nagpur, Maharashtra 440032, India",
-   "reviewFlag": null
+   "name": "Sai Mandir",
+   "lat": 21.0734462,
+   "lon": 79.0808505,
+   "osmMatch": "Sai Mandir, Manish Nagar Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440005, India"
   },
   {
    "seq": 12,
-   "name": "Jaiprakash Nagar",
-   "lat": 21.1016377,
-   "lon": 79.0652118,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "name": "Chhatrapati Shivaji Maharaj Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 13,
-   "name": "Rajiv Nagar",
-   "lat": 21.1017293,
-   "lon": 79.0666241,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Rajiv Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "name": "Snehnagar",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 14,
-   "name": "Somalwada Chowk",
-   "lat": 21.0915489,
-   "lon": 79.07469449999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Somalwada, Nagpur, Maharashtra, India",
-   "reviewFlag": "partial_match"
+   "name": "Jaiprakash Nagar",
+   "lat": 21.1036395,
+   "lon": 79.068179,
+   "osmMatch": "Jaiprakash Nagar, Wardha Road Flyover, Dhantoli, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440005, India"
   },
   {
    "seq": 15,
-   "name": "Ujwal Nagar",
-   "lat": 21.0959388,
-   "lon": 79.06803640000001,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Ujwal Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "name": "Rajiv Nagar",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 16,
-   "name": "Sonegaon Police Station",
-   "lat": 21.090485,
-   "lon": 79.0642392,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "1, Wardha Rd, near Dr Babasaheb Ambedkar International Airport, Sonegaon, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "name": "Somalwada Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 17,
-   "name": "Airport Metro Station",
-   "lat": 21.0867712,
-   "lon": 79.0634973,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "33P7+P95, NH 44, Sonegaon, Nagpur, Maharashtra 440005, India",
-   "reviewFlag": null
+   "name": "Ujjwal Nagar",
+   "lat": 21.0963504,
+   "lon": 79.0663192,
+   "osmMatch": "Ujjwal Nagar, Wardha Road Flyover, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440025, India"
   },
   {
    "seq": 18,
-   "name": "Shivangaon fata",
-   "lat": 21.078307,
-   "lon": 79.06075299999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Shivangaon Fata, Somalwada, Nagpur, Maharashtra 440005, India",
-   "reviewFlag": null
+   "name": "Sonegaon Police Station",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 19,
-   "name": "Chinchbhavan",
-   "lat": 21.0696185,
-   "lon": 79.0605884,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Chinchbhavan, Nagpur, Maharashtra 440037, India",
-   "reviewFlag": null
+   "name": "Airport Metro Station",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 20,
-   "name": "New Airport Metro Station",
-   "lat": 21.0662125,
-   "lon": 79.05564059999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "3384+F7J, MIHAN, Nagpur, Maharashtra 441108, India",
-   "reviewFlag": null
+   "name": "Barakholi",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 21,
-   "name": "Khapri naka",
-   "lat": 21.056019,
-   "lon": 79.05404399999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Khapri Naka, Khapri, Maharashtra 441108, India",
-   "reviewFlag": "partial_match"
+   "name": "Shivangaon Phata",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 22,
-   "name": "Trupati Hotel",
-   "lat": 21.051488,
-   "lon": 79.053328,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Trupati Hotel, Khapri, Maharashtra 441108, India",
-   "reviewFlag": "partial_match"
+   "name": "Chinchbhavan Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 23,
-   "name": "Khapri Phata",
-   "lat": 21.043001,
-   "lon": 79.052076,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Khapri Fata, Parsodi, Maharashtra 441108, India",
-   "reviewFlag": null
+   "name": "New Airport Metro Station",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 24,
-   "name": "Parsodi",
+   "name": "Khapri Naka",
    "lat": null,
    "lon": null,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Parsodi, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "osmMatch": null
   },
   {
    "seq": 25,
-   "name": "Empress Place",
-   "lat": 21.028591,
-   "lon": 79.05141499999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Empress Place, Parsodi, Maharashtra 441108, India",
-   "reviewFlag": null
+   "name": "Trupati Hotel",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 26,
-   "name": "Gavsi-manapur",
-   "lat": 21.0202718,
-   "lon": 79.049145,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Gavsi-Manapur., Maharashtra 441108, India",
-   "reviewFlag": null
+   "name": "Khapri Phata",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 27,
-   "name": "Sahara City",
-   "lat": 21.0186826,
-   "lon": 79.0476662,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Sahara City, Gavsi-Manapur., Maharashtra 441108, India",
-   "reviewFlag": null
+   "name": "Parsodi",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 28,
+   "name": "Empress Place",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
+  },
+  {
+   "seq": 29,
+   "name": "Gawshimanapur",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
+  },
+  {
+   "seq": 30,
+   "name": "Sahara City",
+   "lat": 21.1498134,
+   "lon": 79.0820556,
+   "osmMatch": "Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, India"
+  },
+  {
+   "seq": 31,
    "name": "Jamtha",
-   "lat": 21.0166025,
-   "lon": 79.02983909999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Jamtha, Maharashtra, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   }
  ],
  "R5": [
   {
    "seq": 1,
-   "name": "Jhansi Rani square",
-   "lat": 21.1414848,
-   "lon": 79.0793786,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Jhansi Rani Square, Amravati Rd, Jhansi Rani Square, Sitabardi, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": "partial_match"
+   "name": "Jhansi Rani Chowk",
+   "lat": 21.1411618,
+   "lon": 79.0801886,
+   "osmMatch": "Jhansi Rani Square, North Ambazari Road, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
   },
   {
    "seq": 2,
-   "name": "college of Agriculture Nagpur Library",
-   "lat": 21.1387977,
-   "lon": 79.072709,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Univercity Library, Bus Stop, N Ambazari Rd, near Jain Mandir, Ramdaspeth, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "name": "University Library",
+   "lat": 21.1646479,
+   "lon": 79.042715,
+   "osmMatch": "University Library, Seminary Hills Road, Seminary Hills, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440006, India"
   },
   {
    "seq": 3,
    "name": "Institute of Engineers",
-   "lat": 21.138258,
-   "lon": 79.06991599999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Institution of Engineers, Gorepeth, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "lat": 21.1383147,
+   "lon": 79.0700943,
+   "osmMatch": "Institute of Engineers, North Ambazari Road, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440011, India"
   },
   {
    "seq": 4,
    "name": "Dharampeth",
-   "lat": 21.1397082,
-   "lon": 79.0631071,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Dharampeth, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "lat": 21.1409684,
+   "lon": 79.0624344,
+   "osmMatch": "Dharampeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440010, India"
   },
   {
    "seq": 5,
    "name": "Shankar Nagar Square",
-   "lat": 21.136188,
-   "lon": 79.061572,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Shankar NagarMetro Station, Shankar Nagar, East Shankar Nagar, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "lat": 21.1362125,
+   "lon": 79.0616442,
+   "osmMatch": "Shankar Nagar Square, North Ambazari Road, Ramdaspeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440011, India"
   },
   {
    "seq": 6,
    "name": "LAD College",
-   "lat": 21.133508,
-   "lon": 79.056127,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "L.A.D. College, Shankar Nagar, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": "partial_match"
+   "lat": 21.1329162,
+   "lon": 79.054798,
+   "osmMatch": "LAD College, North Ambazari Road, Dharampeth, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440033, India"
   },
   {
    "seq": 7,
    "name": "NIT Swimming Pool",
-   "lat": 21.1299811,
-   "lon": 79.04874199999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Dharmapeth Science College, Near, N Ambazari Rd, Ambazari, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": "partial_match"
+   "lat": 21.1301823,
+   "lon": 79.0487655,
+   "osmMatch": "NIT Swimming Pool, North Ambazari Road, Shivaji Nagar, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440033, India"
   },
   {
    "seq": 8,
    "name": "Ambazari T Point",
-   "lat": 21.1306205,
-   "lon": 79.0470724,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Ambazari T Point, N Ambazari Rd, Ambazari, Nagpur, Maharashtra 440033, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 9,
    "name": "Dharampeth College",
-   "lat": 21.128685,
-   "lon": 79.045718,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Dharampeth Clg Metro Station, Nagpur, Maharashtra 440033, India",
-   "reviewFlag": null
+   "lat": 21.1314194,
+   "lon": 79.0472131,
+   "osmMatch": "Dharampeth College, Ambazari Road, Bharat Nagar, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440021, India"
   },
   {
    "seq": 10,
    "name": "Subhash Nagar",
-   "lat": 21.1179069,
-   "lon": 79.04402429999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Subhash Nagar, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "lat": 21.1233162,
+   "lon": 79.0420532,
+   "osmMatch": "Subhash Nagar, Hingna Road, Dharampeth, Digdoh, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440036, India"
   },
   {
    "seq": 11,
    "name": "Hingna T Point",
-   "lat": 21.121489,
-   "lon": 79.030338,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Hingna T Point, Takli Seem, Nagpur, Maharashtra 440036, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 12,
    "name": "Yashoda Nagar",
-   "lat": 21.1154931,
-   "lon": 79.0238919,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Yashoda Nagar, Jaitala, Nagpur, Maharashtra 440036, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 13,
    "name": "Vasudev Nagar",
-   "lat": 21.118935,
-   "lon": 79.0197,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Vasudev Nagar, Rajendra Nagar, Nagpur, Maharashtra 440036, India",
-   "reviewFlag": null
+   "lat": 21.1187853,
+   "lon": 79.0194659,
+   "osmMatch": "Vasudev Nagar, SH255:SH260, Rajendra Nagar, Digdoh, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440036, India"
   },
   {
    "seq": 14,
    "name": "Hingna Naka",
-   "lat": 21.1174564,
-   "lon": 79.0173568,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Hingna Naka, Digdoh, Maharashtra, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 15,
    "name": "Balaji Nagar",
-   "lat": 21.115205,
-   "lon": 79.011191,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Balaji Nagar, Rameshwari, Nagpur, Maharashtra 440027, India",
-   "reviewFlag": null
+   "lat": 21.11874,
+   "lon": 79.1074899,
+   "osmMatch": "Balaji Convent, Lane 3, Jawahar Nagar, Nagpur City, Nagpur Urban Taluka, Nagpur, Maharashtra, 440009, India"
   },
   {
    "seq": 16,
    "name": "Mahindra Colony",
    "lat": null,
    "lon": null,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "44FW+HJ5, Tarodi Rd, Bujurg, Nagpur, Maharashtra 440034, India",
-   "reviewFlag": "partial_match"
+   "osmMatch": null
   },
   {
    "seq": 17,
    "name": "Lokmanya Nagar",
-   "lat": 21.1022308,
-   "lon": 78.9952754,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Lokmanya Nagar, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "lat": 21.1108046,
+   "lon": 79.001754,
+   "osmMatch": "Lokmanya Nagar, NH353I, Nildoh, Hingna, Nagpur, Maharashtra, 440019, India"
   },
   {
    "seq": 18,
    "name": "IC Chowk",
-   "lat": 21.1063362,
-   "lon": 78.9987084,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "ic chowk, Plot no 20, Hingna Rd, Lokmanya Nagar, Nildoh ct, Nagpur, Maharashtra 441110, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 19,
-   "name": "Electronic Zone square",
-   "lat": 21.1031026,
-   "lon": 78.9911399,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "ELECTRONIC ZONE SQUARE, 43, Hingna Rd, Gajanan Nagar, MIDC, Lokmanya Nagar, Nildoh ct, Maharashtra 441110, India",
-   "reviewFlag": null
+   "name": "Electronic Zone Chowk",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 20,
    "name": "Rajiv Nagar",
    "lat": null,
    "lon": null,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Rajiv Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "osmMatch": null
   },
   {
    "seq": 21,
    "name": "YCCE College",
-   "lat": 21.0951911,
-   "lon": 78.9785723,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Hingna Rd, Wanadongri ct, Wanadongri, Nagpur, Maharashtra 441110, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 22,
    "name": "Wanadongri",
-   "lat": 21.0986834,
-   "lon": 78.98413049999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Wanadongri, Nildoh, Wanadongri, Maharashtra 441110, India",
-   "reviewFlag": null
+   "lat": 21.0965731,
+   "lon": 78.9662663,
+   "osmMatch": "NARMADA RESIDENCY, Khasra No 27, Wanadongri,, Nagpur City, Hingna, Nagpur, Maharashtra, 441110, India"
   },
   {
    "seq": 23,
    "name": "Mahajan Wadi",
-   "lat": 21.0883143,
-   "lon": 78.9746767,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Mahajanwadi, Wanadongri ct, Wanadongri, Maharashtra 441110, India",
-   "reviewFlag": null
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 24,
-   "name": "Hingna Raipur",
-   "lat": 21.0776405,
-   "lon": 78.96771079999999,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Raipur, Maharashtra 441110, India",
-   "reviewFlag": null
+   "name": "Jinning Press",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   },
   {
    "seq": 25,
+   "name": "Hingna Raipur",
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
+  },
+  {
+   "seq": 26,
    "name": "Hingna Gaon",
-   "lat": 21.0735488,
-   "lon": 78.9613486,
-   "osmMatch": null,
-   "source": "google_maps",
-   "googleAddress": "Hingna, Maharashtra 441110, India",
-   "reviewFlag": "partial_match"
+   "lat": null,
+   "lon": null,
+   "osmMatch": null
   }
  ]
 }
