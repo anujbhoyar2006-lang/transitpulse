@@ -59,14 +59,14 @@ The lists below preserve the order shown in the notebook. Spellings that are dif
 **Listed entries:** 17
 
 1. Koradi Naka
-2. Wox Cooler [handwriting unclear]
-3. Faid Nagar [spelling to verify]
+2. Wox Cooler
+3. Farid Nagar
 4. Railway Crossing 1
 5. Faras Chowk
 6. Mankapur Ring Road
-7. Indora Stadium Mankapur
+7. Indoor Stadium Mankapur
 8. Nelson Chowk
-9. Payal Khana Chowk
+9. Pagal Khana Chowk
 10. Sardar Chhaoni Chowk
 11. Sadar Anjuman
 12. Moti Mahal
@@ -80,29 +80,29 @@ The lists below preserve the order shown in the notebook. Spellings that are dif
 
 **Notebook heading:** Route 2
 **Listed start:** Liberty Square
-**Listed end:** Khaire Village
+**Listed end:** Khairee Village
 **Visible entries:** 20
 
 1. Liberty Square
-2. LTC Chowk
-3. Gadigudam
+2. LIC Chowk
+3. Gaddigodam
 4. Gurudwara Kamptee Road
 5. Sai Mandir Clark Town
 6. Kadvi Chowk
-7. Bezonbag
+7. Bezonbaug
 8. 10 No. Puliya
 9. Indora Chowk
 10. Lal Godam
 11. Teka Naka
 12. Automotive Chowk
-13. Pioli Nadi [spelling to verify]
+13. Pioli Nadi
 14. Uppal Wadi
 15. Khasara Naka No. 2
 16. Bhilgaon
 17. Naglok
 18. Suman Vihar Bhilgaon
-19. Kapilpash Chowk [spelling to verify]
-20. Khaire Village
+19. Kapilansh Chowk
+20. Khairee Village
 
 #### Route 4
 
@@ -116,7 +116,7 @@ The user confirmed that the right-hand column continues the left-hand column, to
 1. Morris College T-Point
 2. Moonlight
 3. Panchsheel Chowk
-4. Phantoli [spelling to verify]
+4. Dhantoli
 5. Lokmat Chowk
 6. The Hitavada
 7. Rahate Colony
@@ -125,23 +125,23 @@ The user confirmed that the right-hand column continues the left-hand column, to
 10. Ajni Metro Station
 11. Sai Mandir
 12. Chhatrapati Shivaji Maharaj Chowk
-13. Sonegaon
+13. Snehnagar
 14. Jaiprakash Nagar
 15. Rajiv Nagar
 16. Somalwada Chowk
 17. Ujjwal Nagar
 18. Sonegaon Police Station
 19. Airport Metro Station
-20. Butibori
+20. Barakholi
 21. Shivangaon Phata
 22. Chinchbhavan Chowk
 23. New Airport Metro Station
 24. Khapri Naka
-25. Trupati Hotel [spelling to verify]
+25. Trupati Hotel
 26. Khapri Phata
 27. Parsodi
 28. Empress Place
-29. Gawshimangapur [spelling to verify]
+29. Gawshimanapur
 30. Sahara City
 31. Jamtha
 
@@ -159,27 +159,27 @@ The user confirmed that the right-hand column continues the left-hand column, to
 1. Jhansi Rani Chowk
 2. University Library
 3. Institute of Engineers
-4. Dharampeth [reading/spelling to verify]
+4. Dharampeth
 5. Shankar Nagar Square
 6. LAD College
 7. NIT Swimming Pool
 8. Ambazari T-Point
-9. Subhash Dharampeth Chowk [reading/spelling to verify]
+9. Dharampeth College (notebook: Subhash Dharampeth Clg)
 10. Subhash Nagar
 11. Hingna T-Point
 12. Yashoda Nagar
 13. Vasudev Nagar
 14. Hingna Naka
-15. Bajaj Nagar [handwriting to verify]
+15. Balaji Nagar
 16. Mahindra Colony
 17. Lokmanya Nagar
-18. ITI Chowk
+18. IC Chowk
 19. Electronic Zone Chowk
 20. Rajiv Nagar
 21. YCCE College
 22. Wanadongri
 23. Mahajan Wadi
-24. Tinning Press
+24. Jinning Press
 25. Hingna Raipur
 26. Hingna Gaon
 
@@ -198,7 +198,7 @@ Do not invent stop sequences for Routes 3 or 6.
 | Route | Notebook list available? | Visible ordered entries | Listed first entry | Listed final entry |
 | --- | --- | --- | --- | --- |
 | Route 1 | Yes | 17 | Koradi Naka | Morris College T-Point |
-| Route 2 | Yes | 20 | Liberty Square | Khaire Village |
+| Route 2 | Yes | 20 | Liberty Square | Khairee Village |
 | Route 3 | No | Not supplied | Not supplied | Map label: Kapsi BK |
 | Route 4 | Yes | 31 | Morris College T-Point | Jamtha |
 | Route 5 | Yes | 26 | Jhansi Rani Chowk | Hingna Gaon |
@@ -900,9 +900,30 @@ This section records what exists in the repository. It does not approve any prop
 - Sahara City (R4), Balaji Nagar (R5): geocoded points were 6 to 9 km off the route.
 - Sai Mandir (R4): geocoder matched Shri Sai Mandir, Beltarodi, about 5 km south of where the route needs it.
 - University Library (R5): geocoded point is about 4.5 km from both neighbouring stops, which are 1.2 km apart. The real university library is about 6 km from Jhansi Rani Chowk. No coordinate fits.
-- Dharampeth College (R5): approximate only. The pin is on the college campus, not on a road. The notebook name at this position is "Subhash Dharampeth Chowk", which needs checking.
+- Dharampeth College (R5): approximate only. The pin is on the college campus, not on a road. The notebook writes this stop as "Subhash Dharampeth Clg"; the name was confirmed on 2026-12-12.
 
 **Known data gaps**
 - Only 33 of 94 route-stop rows have coordinates. All 30 coordinates in the seed come from an OpenStreetMap lookup and are unverified.
-- Seed spellings differ from the notebook for several stops (Pagal Khana vs Payal Khana, Farid Nagar vs Faid Nagar, Indoor vs Indora Stadium, Khairee vs Khaire Village).
+- Spellings were checked against the notebook photos on 2026-12-12 and the typed lists above were corrected (for example Barakholi, not Butibori; Snehnagar, not Sonegaon; Dhantoli, not Phantoli; Balaji Nagar, not Bajaj Nagar). Minor variants kept as in the seed: Bezonbagh, Uppalwadi, The Hitavada.
 - The seed script never clears an existing coordinate. A stop that becomes withheld in code keeps its old location in a database that was already seeded.
+
+## 25. Architecture decision and R4 cross-check (added 2026-12-12)
+
+**Architecture (confirmed by the project owner; do not add technologies outside this table)**
+
+| Component | Technology |
+| --- | --- |
+| Passenger web app offline assets | Cache Storage |
+| Passenger web app offline data | IndexedDB |
+| Driver offline GPS collection | SQLite / Room |
+| Background GPS tracking | Android Foreground Service |
+| Reliable background synchronization | WorkManager |
+| Real-time location updates | WebSocket |
+| Central database | PostgreSQL |
+
+To settle at the start of Phase 3: whether the driver app is native Android (Room and WorkManager are native Android tools), and whether the Socket.IO server already in the backend is acceptable for the WebSocket layer.
+
+**Route 4 cross-check**
+- R4 as written in the notebook matches Moovit's NMPL line 290 (Sadar Police Station / Income Tax Office to Butibori M.I.D.C. Gate) from Morris College T Point to Jamtha, stop for stop, with minor spelling differences. Line 290 continues past Jamtha to Butibori; the notebook route ends at Jamtha.
+- The earlier "Butibori" at R4 #20 was a misreading of "Barakholi".
+- Moovit is a reference for checking order only. The notebook remains the source.
