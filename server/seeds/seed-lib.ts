@@ -18,10 +18,10 @@ const SEPARATE_PER_ROUTE = new Set(['rajiv nagar']);
 
 /** Geocoder matches that are implausible against the route geometry: imported WITHOUT a location, flagged for review. */
 const SUSPECT_COORDS: Record<string, string> = {
-  'R5|balaji nagar': 'OSM match is ~9 km east of the Hingna-bound corridor (matched a school in Jawahar Nagar)',
-  'R4|sahara city': 'OSM match is a generic city-level point, ~6 km from the previous stop',
-  'R4|sai mandir': 'OSM match is ~5 km south of the Wardha Road corridor, causing a route reversal back to Jaiprakash Nagar',
-  'R5|university library': 'OSM match is ~4.7 km NW on Seminary Hills, causing a sharp route reversal back to North Ambazari Road',
+  'R1|moti mahal': 'Geocoder returned a generic city-level point, 1.7-2.3 km from both neighbouring stops',
+  'R4|parsodi': 'Geocoded point is ~9 km off the corridor between Khapri Phata and Empress Place',
+  'R5|mahindra colony': 'Geocoded point is ~14 km east of the Hingna corridor',
+  'R5|rajiv nagar': 'Geocoded point duplicates the R4 Somalwada stop, ~8 km from its Hingna Road neighbours',
 };
 
 export interface SeedReport { routes: number; stops: number; routeStops: number; withCoords: number; warnings: string[] }
