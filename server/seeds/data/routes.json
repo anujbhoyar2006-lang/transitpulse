@@ -130,7 +130,7 @@
   },
   {
    "seq": 2,
-   "name": "LJC Chowk",
+   "name": "LIC Chowk",
    "lat": null,
    "lon": null,
    "osmMatch": null
@@ -603,7 +603,7 @@
   },
   {
    "seq": 18,
-   "name": "JC Chowk",
+   "name": "IC Chowk",
    "lat": null,
    "lon": null,
    "osmMatch": null
