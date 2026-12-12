@@ -927,3 +927,19 @@ To settle at the start of Phase 3: whether the driver app is native Android (Roo
 - R4 as written in the notebook matches Moovit's NMPL line 290 (Sadar Police Station / Income Tax Office to Butibori M.I.D.C. Gate) from Morris College T Point to Jamtha, stop for stop, with minor spelling differences. Line 290 continues past Jamtha to Butibori; the notebook route ends at Jamtha.
 - The earlier "Butibori" at R4 #20 was a misreading of "Barakholi".
 - Moovit is a reference for checking order only. The notebook remains the source.
+
+
+
+
+## 26. Final route data (confirmed by the project owner, 2026-12-12)
+
+- new_routes_spreadsheet.xlsx replaces the notebook transcription as the route source for R1, R2, R4 and R5.
+- Row counts: R1 16, R2 18, R4 28, R5 25 = 87 route-stop rows (85 unique stops after merging Liberty and Morris College T Point).
+- These seven notebook stops were removed on purpose: Railway Crossing 1 (R1); LIC Chowk and Sai Mandir Clark Town (R2); Sai Mandir, Snehnagar and Barakholi (R4); Jinning Press (R5).
+- Stop names follow the spreadsheet.
+- Coordinates come from Google Maps and are unverified, except Liberty (owner-measured, §24).
+- Coordinates withheld (NULL, needs_review): Moti Mahal (R1), Parsodi (R4), Mahindra Colony (R5), Rajiv Nagar (R5). Each is a clearly wrong geocoder point (generic city point or 8-14 km off the corridor).
+- The sheet's distance columns are NOT used: in 41 of 82 legs the straight-line distance exceeds the stated road distance. distance_from_origin_m stays NULL until route geometry exists.
+- R5 stop 2 name: [pending owner decision: "University Library" or "college of Agriculture Nagpur Library"].
+- Superseded: the 94 / 92 / 30-coordinate counts in §23 and §24, and the withheld-stop list in §24 (Sahara City, Balaji Nagar, Sai Mandir and University Library now have usable data or are removed).
+- Routes 3 and 6 are still not supplied.
