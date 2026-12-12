@@ -943,3 +943,16 @@ To settle at the start of Phase 3: whether the driver app is native Android (Roo
 - R5 stop 2 name: [pending owner decision: "University Library" or "college of Agriculture Nagpur Library"].
 - Superseded: the 94 / 92 / 30-coordinate counts in §23 and §24, and the withheld-stop list in §24 (Sahara City, Balaji Nagar, Sai Mandir and University Library now have usable data or are removed).
 - Routes 3 and 6 are still not supplied.
+
+## 27. Architecture diagram (confirmed by the project owner, 2026-12-12)
+
+This diagram supersedes the first open question in section 25: the driver app is React + Capacitor, not a fully native Android app. The Passenger app is also React + Capacitor. Still open for Phase 3: the Capacitor plugins for background GPS and for SQLite, and whether the existing Socket.IO server is acceptable as the WebSocket layer.
+
+```mermaid
+flowchart TB
+  D["Driver App<br/>React + Capacitor"] --> S[("SQLite<br/>Offline GPS records")]
+  S -->|GPS sync| B["Backend Server<br/>API + WebSocket"]
+  B --> DB[("Central Database<br/>Permanent storage")]
+  B -->|Live updates| I[("IndexedDB<br/>Offline routes and stops")]
+  I --> P["Passenger App<br/>React + Capacitor"]
+```
