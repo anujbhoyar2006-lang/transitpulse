@@ -9,6 +9,24 @@ const stopsByQuery = async (q: string) =>
   (await request(app).get(`/stops?q=${encodeURIComponent(q)}`).expect(200)).body.stops as any[];
 
 describe('transport catalog', () => {
+
+    it('stores the sheet cumulative distances in metres (approximate, not road-verified)', async () => {
+    const q = await pool.query(
+      `SELECT r.route_code,
+              max(rs.distance_from_origin_m)::int AS total_m,
+              min(rs.distance_from_origin_m)::int AS first_m,
+              count(rs.distance_from_origin_m)::int AS n
+       FROM route_stops rs JOIN routes r ON r.id = rs.route_id
+       GROUP BY r.route_code ORDER BY r.route_code`);
+    expect(q.rows).toEqual([
+      { route_code: 'R1', total_m: 7300, first_m: 0, n: 16 },
+      { route_code: 'R2', total_m: 11300, first_m: 0, n: 18 },
+      { route_code: 'R4', total_m: 18000, first_m: 0, n: 28 },
+      { route_code: 'R5', total_m: 12800, first_m: 0, n: 25 },
+    ]);
+  });
+
+
   it('lists the four seeded routes (R3 and R6 not supplied)', async () => {
     const r = await request(app).get('/routes').expect(200);
     expect(r.body.routes.map((x: any) => x.code)).toEqual(['R1', 'R2', 'R4', 'R5']);
