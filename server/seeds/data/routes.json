@@ -8,7 +8,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Koradi Naka, Shambhu Nagar, Nagpur, Maharashtra 441111, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 0
   },
   {
    "seq": 2,
@@ -18,7 +19,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Wax Cooler Chowk, Shambhu Nagar, Nagpur, Maharashtra 440030",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 1.736
   },
   {
    "seq": 3,
@@ -28,7 +30,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Baba Farid Nagar, Zingabai Takli, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.608
   },
   {
    "seq": 4,
@@ -38,7 +41,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "9, Godhani Road, Zingabai Takli, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.829
   },
   {
    "seq": 5,
@@ -48,7 +52,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Mankapur Ring Rd, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 3.068
   },
   {
    "seq": 6,
@@ -58,7 +63,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Indoor Stadium Mankapur, New Mankapur, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4.33
   },
   {
    "seq": 7,
@@ -68,7 +74,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Nelson Square, Police Line Takli, Nagpur, Maharashtra 440030, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4.4
   },
   {
    "seq": 8,
@@ -78,7 +85,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Pagal Khana Square, Chitnavis Nagar, Byramji Town, Nagpur, Maharashtra 440013, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4.44
   },
   {
    "seq": 9,
@@ -88,7 +96,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Chhaoni Chowk Bus Stop, Koradi Rd, Near Chhaoni Masjid, Rajnagar, Nagpur, Maharashtra 440013, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 5.1
   },
   {
    "seq": 10,
@@ -98,7 +107,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "538J+385, Mangalwari Bazar Rd, Sadar, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 5.41
   },
   {
    "seq": 11,
@@ -108,7 +118,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Nagpur, Maharashtra, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 6.2
   },
   {
    "seq": 12,
@@ -118,7 +129,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Liberty Chowk, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 6.6
   },
   {
    "seq": 13,
@@ -128,7 +140,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Kasturchand Park, 44, Kingsway Rd, near Kasturchand Park, Mohan Nagar, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 6.8
   },
   {
    "seq": 14,
@@ -138,7 +151,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "RBI Square, Civil Lines, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 6.9
   },
   {
    "seq": 15,
@@ -148,7 +162,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Zero Mile Square, Civil Lines, Nagpur, Maharashtra 440001",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.2
   },
   {
    "seq": 16,
@@ -158,7 +173,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Morris College T Point, Sitabuldi, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 7.3
   }
  ],
  "R2": [
@@ -170,7 +186,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Shop No.112, Servey No.101, Sheet No. 199, Empress City Mall, Mauza, Near Gandhi Sagar Lake, Cotton Market, Empress City, Nagpur, Maharashtra 440018, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 0
   },
   {
    "seq": 2,
@@ -180,7 +197,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Gaddigodam Square Metro Station, Gaddigodam Chowk, Mohan Nagar, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 0.65
   },
   {
    "seq": 3,
@@ -190,7 +208,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Kamptee Rd & Gurudwara Rd, Bank Colony, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 1.6
   },
   {
    "seq": 4,
@@ -200,7 +219,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Kadbi Chowk, Nagpur, Maharashtra 440014, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 1.8
   },
   {
    "seq": 5,
@@ -210,7 +230,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Bezonbagh, Nagpur, Maharashtra 440014, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.5
   },
   {
    "seq": 6,
@@ -220,7 +241,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "10 No Puliya, 495, Lashkari Bagh Rd, Lashkari Bagh, Nagpur, Maharashtra 440017, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.59
   },
   {
    "seq": 7,
@@ -230,7 +252,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Near Indora Chowk, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.61
   },
   {
    "seq": 8,
@@ -240,7 +263,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "54G4+WCR Lal gudam chowk, Kamptee Rd, Vaishali Nagar, Teka Naka, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 3.7
   },
   {
    "seq": 9,
@@ -250,7 +274,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Teka Naka, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4
   },
   {
    "seq": 10,
@@ -260,7 +285,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Automotive Square Metro Station, Dixit Nagar, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 5.6
   },
   {
    "seq": 11,
@@ -270,7 +296,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Pili Nadi, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 6.6
   },
   {
    "seq": 12,
@@ -280,7 +307,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Uppalwadi, Pili Nadi, Nagpur, Maharashtra 440026, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 7.1
   },
   {
    "seq": 13,
@@ -290,7 +318,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Naka No. 2 Bus Stop, Khasala, Bhilgaon, Nagpur, Bhilgaon, Maharashtra 440029, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.9
   },
   {
    "seq": 14,
@@ -300,7 +329,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Bhilgaon, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 8.3
   },
   {
    "seq": 15,
@@ -310,7 +340,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "642V+5CX, Kamptee Rd, near Akashwani Tower, Bhilgaon, Maharashtra 440029, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 8.4
   },
   {
    "seq": 16,
@@ -320,7 +351,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Suman Vihar, Bhilgaon, Maharashtra 440029, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 9.3
   },
   {
    "seq": 17,
@@ -330,7 +362,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Chowk, 19, Sai Mandir Rd, 1st Bus Stop, Dattatray Nagar, Ayodhya nagar, Nagpur, Maharashtra 440024, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 9.7
   },
   {
    "seq": 18,
@@ -340,7 +373,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Khairy, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 11.3
   }
  ],
  "R4": [
@@ -352,7 +386,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Morris College T Point, Sitabuldi, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 0
   },
   {
    "seq": 2,
@@ -362,7 +397,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Police Station Rd, opp. Sitabuldi, Variety Square, Sitabuldi, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 1
   },
   {
    "seq": 3,
@@ -372,7 +408,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Panchsheel Square 1, Panchshil Chowk, Ramdaspeth, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 1.6
   },
   {
    "seq": 4,
@@ -382,7 +419,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Dhantoli, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.1
   },
   {
    "seq": 5,
@@ -392,7 +430,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Lokmat Square, Ramdaspeth, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.2
   },
   {
    "seq": 6,
@@ -402,7 +441,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "The Hitavada, Gorakshan, Dhantoli, Nagpur, Maharashtra 440012, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 2.3
   },
   {
    "seq": 7,
@@ -412,7 +452,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Rahate Colony, Dhantoli, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.7
   },
   {
    "seq": 8,
@@ -422,7 +463,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Central Jail Quarters, Vasant Nagar, Nagpur, Maharashtra 440020, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 3.2
   },
   {
    "seq": 9,
@@ -432,7 +474,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Ajni Square, Nagpur, Maharashtra 440015, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 3.9
   },
   {
    "seq": 10,
@@ -442,7 +485,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "401, Nagpur - Chandrapur Rd, Ajni Square, Ramakrishna Nagar, Vivekanand Nagar, Nagpur, Maharashtra 440015, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4
   },
   {
    "seq": 11,
@@ -452,7 +496,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "44W3+3H7, Chandrapur - Mul - Nagbhir - Nagpur Hwy, Shree Chatrapati Shivaji Square, Mahal, Nagpur, Maharashtra 440032, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4.9
   },
   {
    "seq": 12,
@@ -462,7 +507,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 5.6
   },
   {
    "seq": 13,
@@ -472,7 +518,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Rajiv Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 5.9
   },
   {
    "seq": 14,
@@ -482,7 +529,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Somalwada, Nagpur, Maharashtra, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 6.7
   },
   {
    "seq": 15,
@@ -492,7 +540,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Ujwal Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7
   },
   {
    "seq": 16,
@@ -502,7 +551,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "1, Wardha Rd, near Dr Babasaheb Ambedkar International Airport, Sonegaon, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.2
   },
   {
    "seq": 17,
@@ -512,7 +562,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "33P7+P95, NH 44, Sonegaon, Nagpur, Maharashtra 440005, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.6
   },
   {
    "seq": 18,
@@ -522,7 +573,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Shivangaon Fata, Somalwada, Nagpur, Maharashtra 440005, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.8
   },
   {
    "seq": 19,
@@ -532,7 +584,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Chinchbhavan, Nagpur, Maharashtra 440037, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 9.8
   },
   {
    "seq": 20,
@@ -542,7 +595,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "3384+F7J, MIHAN, Nagpur, Maharashtra 441108, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 10.3
   },
   {
    "seq": 21,
@@ -552,7 +606,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Khapri Naka, Khapri, Maharashtra 441108, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 10.6
   },
   {
    "seq": 22,
@@ -562,7 +617,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Trupati Hotel, Khapri, Maharashtra 441108, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 11
   },
   {
    "seq": 23,
@@ -572,7 +628,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Khapri Fata, Parsodi, Maharashtra 441108, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 12
   },
   {
    "seq": 24,
@@ -582,7 +639,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Parsodi, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 13.7
   },
   {
    "seq": 25,
@@ -592,7 +650,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Empress Place, Parsodi, Maharashtra 441108, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 14.3
   },
   {
    "seq": 26,
@@ -602,7 +661,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Gavsi-Manapur., Maharashtra 441108, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 15.4
   },
   {
    "seq": 27,
@@ -612,7 +672,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Sahara City, Gavsi-Manapur., Maharashtra 441108, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 15.8
   },
   {
    "seq": 28,
@@ -622,7 +683,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Jamtha, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 18
   }
  ],
  "R5": [
@@ -634,7 +696,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Jhansi Rani Square, Amravati Rd, Jhansi Rani Square, Sitabardi, Nagpur, Maharashtra 440001, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 0
   },
   {
    "seq": 2,
@@ -644,7 +707,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Univercity Library, Bus Stop, N Ambazari Rd, near Jain Mandir, Ramdaspeth, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 1.1
   },
   {
    "seq": 3,
@@ -654,7 +718,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Institution of Engineers, Gorepeth, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 1.5
   },
   {
    "seq": 4,
@@ -664,7 +729,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Dharampeth, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.2
   },
   {
    "seq": 5,
@@ -674,7 +740,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Shankar NagarMetro Station, Shankar Nagar, East Shankar Nagar, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 2.8
   },
   {
    "seq": 6,
@@ -684,7 +751,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "L.A.D. College, Shankar Nagar, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 3.3
   },
   {
    "seq": 7,
@@ -694,7 +762,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Dharmapeth Science College, Near, N Ambazari Rd, Ambazari, Nagpur, Maharashtra 440010, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 3.8
   },
   {
    "seq": 8,
@@ -704,7 +773,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Ambazari T Point, N Ambazari Rd, Ambazari, Nagpur, Maharashtra 440033, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4
   },
   {
    "seq": 9,
@@ -714,7 +784,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Dharampeth Clg Metro Station, Nagpur, Maharashtra 440033, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 4.3
   },
   {
    "seq": 10,
@@ -724,7 +795,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Subhash Nagar, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 6.73
   },
   {
    "seq": 11,
@@ -734,7 +806,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Hingna T Point, Takli Seem, Nagpur, Maharashtra 440036, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.1
   },
   {
    "seq": 12,
@@ -744,7 +817,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Yashoda Nagar, Jaitala, Nagpur, Maharashtra 440036, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.5
   },
   {
    "seq": 13,
@@ -754,7 +828,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Vasudev Nagar, Rajendra Nagar, Nagpur, Maharashtra 440036, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 7.85
   },
   {
    "seq": 14,
@@ -764,7 +839,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Hingna Naka, Digdoh, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 8.1
   },
   {
    "seq": 15,
@@ -774,7 +850,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Balaji Nagar, Rameshwari, Nagpur, Maharashtra 440027, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 8.3
   },
   {
    "seq": 16,
@@ -784,7 +861,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "44FW+HJ5, Tarodi Rd, Bujurg, Nagpur, Maharashtra 440034, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 8.7
   },
   {
    "seq": 17,
@@ -794,7 +872,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Lokmanya Nagar, Nagpur, Maharashtra, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 9
   },
   {
    "seq": 18,
@@ -804,7 +883,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "ic chowk, Plot no 20, Hingna Rd, Lokmanya Nagar, Nildoh ct, Nagpur, Maharashtra 441110, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 9.34
   },
   {
    "seq": 19,
@@ -814,7 +894,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "ELECTRONIC ZONE SQUARE, 43, Hingna Rd, Gajanan Nagar, MIDC, Lokmanya Nagar, Nildoh ct, Maharashtra 441110, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 9.8
   },
   {
    "seq": 20,
@@ -824,7 +905,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Rajiv Nagar, Jai Prakash Nagar, Somalwada, Nagpur, Maharashtra 440025, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 10.2
   },
   {
    "seq": 21,
@@ -834,7 +916,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Hingna Rd, Wanadongri ct, Wanadongri, Nagpur, Maharashtra 441110, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 10.6
   },
   {
    "seq": 22,
@@ -844,7 +927,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Wanadongri, Nildoh, Wanadongri, Maharashtra 441110, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 11.2
   },
   {
    "seq": 23,
@@ -854,7 +938,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Mahajanwadi, Wanadongri ct, Wanadongri, Maharashtra 441110, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 11.5
   },
   {
    "seq": 24,
@@ -864,7 +949,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Raipur, Maharashtra 441110, India",
-   "reviewFlag": null
+   "reviewFlag": null,
+   "distFromStartKm": 12.5
   },
   {
    "seq": 25,
@@ -874,7 +960,8 @@
    "osmMatch": null,
    "source": "google_maps",
    "googleAddress": "Hingna, Maharashtra 441110, India",
-   "reviewFlag": "partial_match"
+   "reviewFlag": "partial_match",
+   "distFromStartKm": 12.8
   }
  ]
 }
