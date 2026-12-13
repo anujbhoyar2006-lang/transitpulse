@@ -33,6 +33,15 @@ export const tripsRepository = {
       [id, lat ?? null, lon ?? null]);
     return r.rows[0];
   },
+    async closeAbandoned(db: Queryable, idleMinutes: number) {
+    const r = await db.query(
+      `UPDATE trips t SET status = 'completed', ended_at = now()
+       WHERE t.status = 'active'
+         AND COALESCE((SELECT max(g.received_at) FROM gps_points g WHERE g.trip_id = t.id), t.started_at)
+             < now() - ($1::float8 * interval '1 minute')
+       RETURNING t.id, t.bus_id, t.route_id`, [idleMinutes]);
+    return r.rows as { id: string; bus_id: string; route_id: string }[];
+  },
   async pointCount(db: Queryable, tripId: string) {
     const r = await db.query('SELECT count(*)::int AS n FROM gps_points WHERE trip_id = $1', [tripId]);
     return r.rows[0].n as number;
