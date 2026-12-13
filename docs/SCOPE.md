@@ -976,3 +976,29 @@ flowchart TB
 - Exceptions already in the data: the Liberty stop (owner-measured; the sheet's R2 Liberty Square point was about 1.9 km away) and the four withheld stops (no coordinates, section 26).
 - Open question for the ETA model owner: does the model read stop coordinates, or only the distance columns and stop order? If it does not use coordinates, corrections are safe and the review checklist (coordinate_review.xlsx, kept outside the repo) can be done later.
 - Known cost: a few stops may appear slightly off on the passenger map.
+
+## 30. ETA model interface and the coordinate rule (2026-12-12; supersedes section 29)
+
+- Rule from the ETA model owner: only the lat and lon values of the spreadsheet may be changed. Stop names, stop numbers, stop order, route numbers and the distance columns stay exactly as in docs/data/new_routes_spreadsheet.xlsx.
+- The model does not receive coordinates, so correcting lat and lon does not change what it sees. The coordinate review (coordinate_review.xlsx) may go ahead.
+- The ETA model is a separate Python (FastAPI) service. POST /predict_eta with this JSON (example values from the model owner's screenshot):
+
+```json
+{
+  "route_id": 4,
+  "next_stop_name": "Dhantoli",
+  "distance_to_next_stop": 2.1,
+  "average_speed": 14,
+  "current_speed_kmh": 12,
+  "traffic_level": "normal",
+  "hour_of_day": 11,
+  "minute_of_day": 35,
+  "day_of_week": 0,
+  "stop_dwell_time": 120,
+  "next_stop_seq": 4
+}
+```
+
+- Response: {"ETA": "5.308 Minutes"}. The value is text, so the backend must read the number out of it. It covers the next stop only.
+- Pending answers from the model owner: what minute_of_day and day_of_week mean exactly, the allowed traffic_level values, what average_speed and stop_dwell_time are meant to be, the units of distance_to_next_stop, how to get ETAs for later stops, and whether names must match the sheet exactly (including the trailing space in "Chinchbhavan ").
+- Integration notes: send stop names exactly as the sheet has them for that route and stop number (the database merges Liberty and Morris College into one stop). The four stops without coordinates have no computed distance, so use the sheet's leg distance. Keep the backend's fallback ETA for when the ETA service is not reachable.
