@@ -1,3 +1,4 @@
+import { env } from '../../config/env.js';
 import { pool, withTransaction } from '../../shared/database/pool.js';
 import { AppError } from '../../shared/errors/AppError.js';
 import { assignmentsRepository } from '../assignments/assignments.repository.js';
@@ -67,4 +68,11 @@ export const tripsService = {
     realtimeBus.emitTripEnded({ tripId, busId: result.bus_id, routeId: result.route_id });
     return mapTrip(result);
   },
+
+    async closeAbandoned(idleMinutes: number = env.TRIP_AUTO_CLOSE_MINUTES) {
+    const closed = await repo.closeAbandoned(pool, idleMinutes);
+    for (const t of closed) realtimeBus.emitTripEnded({ tripId: t.id, busId: t.bus_id, routeId: t.route_id });
+    return closed.length;
+  },
+
 };

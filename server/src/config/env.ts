@@ -16,6 +16,10 @@ const schema = z.object({
   GPS_MAX_EVENT_AGE_HOURS: z.coerce.number().positive().default(72),
   GPS_LATE_UPLOAD_GRACE_MINUTES: z.coerce.number().nonnegative().default(120),
 
+    TRIP_AUTO_CLOSE_MINUTES: z.coerce.number().positive().default(120),
+  TRIP_SWEEP_INTERVAL_SECONDS: z.coerce.number().int().positive().default(300),
+
+
   POSITION_LIVE_SECONDS: z.coerce.number().int().positive().default(45),
   POSITION_STALE_SECONDS: z.coerce.number().int().positive().default(300),
 
