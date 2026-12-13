@@ -962,3 +962,17 @@ flowchart TB
   B -->|Live updates| I[("IndexedDB<br/>Offline routes and stops")]
   I --> P["Passenger App<br/>React + Capacitor"]
 ```
+
+## 28. Route geometry decision (2026-12-12)
+
+- No road geometry (GPX, GeoJSON or KML) is available for R1, R2, R4 or R5.
+- The route_shapes table stays empty. A line made by joining stop coordinates is not verified road geometry, and the provisional ETA treats a stored shape as higher-confidence input, so we do not store one.
+- If the passenger map needs a line, the app may draw straight segments between consecutive stops at display time, labelled approximate. Nothing is saved to the database.
+- The ETA model comes from another team member and was trained on docs/data/new_routes_spreadsheet.xlsx. How it takes distances and coordinates is settled when it is integrated.
+
+## 29. Coordinates stay as in the spreadsheet (2026-12-12)
+
+- The ETA model was trained on docs/data/new_routes_spreadsheet.xlsx. To avoid changing what it sees, stop coordinates are not corrected. They stay exactly as in the spreadsheet.
+- Exceptions already in the data: the Liberty stop (owner-measured; the sheet's R2 Liberty Square point was about 1.9 km away) and the four withheld stops (no coordinates, section 26).
+- Open question for the ETA model owner: does the model read stop coordinates, or only the distance columns and stop order? If it does not use coordinates, corrections are safe and the review checklist (coordinate_review.xlsx, kept outside the repo) can be done later.
+- Known cost: a few stops may appear slightly off on the passenger map.
