@@ -49,6 +49,8 @@ This is a hand-drawn schematic, not a surveyed map. It does not provide coordina
 
 ### B. Route lists transcribed from the notebook
 
+> **Superseded on 2026-12-12:** these notebook lists are kept as history. The route source is now new_routes_spreadsheet.xlsx (section 26), which removed seven stops and renamed several. The spellings below were corrected against the notebook photos.
+
 The lists below preserve the order shown in the notebook. Spellings that are difficult to read are marked for verification rather than silently corrected.
 
 #### Route 1
@@ -855,6 +857,8 @@ Do not begin with ETA or realtime map animation before the trip/GPS data pipelin
 
 ## 23. Implementation status (added 2026-12-11; not a Notion-confirmed decision)
 
+> **Superseded on 2026-12-12:** the counts and withheld stops below describe the old notebook seed. Current data (section 26): 4 routes, 85 stops, 87 route-stop rows, 81 with coordinates.
+
 This section records what exists in the repository. It does not approve any proposal above.
 
 **Built and verified locally (26 of 26 tests passing):**
@@ -888,6 +892,8 @@ This section records what exists in the repository. It does not approve any prop
 **Not built yet:** `route_shapes` import, passenger-side offline ETA, driver SQLite queue and sync manager, the Driver app and the Passenger app.
 
 ## 24. Decisions and data findings (added 2026-12-12; edited directly in this file)
+
+> **Partly superseded on 2026-12-12:** section 26 replaces the data counts and the withheld-stop list. The decisions on route direction, Liberty and Morris College still stand.
 
 **Confirmed by the project owner**
 - Morris College T-Point (end of R1, start of R4) is one physical stop.
@@ -927,3 +933,80 @@ To settle at the start of Phase 3: whether the driver app is native Android (Roo
 - R4 as written in the notebook matches Moovit's NMPL line 290 (Sadar Police Station / Income Tax Office to Butibori M.I.D.C. Gate) from Morris College T Point to Jamtha, stop for stop, with minor spelling differences. Line 290 continues past Jamtha to Butibori; the notebook route ends at Jamtha.
 - The earlier "Butibori" at R4 #20 was a misreading of "Barakholi".
 - Moovit is a reference for checking order only. The notebook remains the source.
+
+
+
+
+## 26. Final route data (confirmed by the project owner, 2026-12-12)
+
+- new_routes_spreadsheet.xlsx replaces the notebook transcription as the route source for R1, R2, R4 and R5.
+- Row counts: R1 16, R2 18, R4 28, R5 25 = 87 route-stop rows (85 unique stops after merging Liberty and Morris College T Point).
+- These seven notebook stops were removed on purpose: Railway Crossing 1 (R1); LIC Chowk and Sai Mandir Clark Town (R2); Sai Mandir, Snehnagar and Barakholi (R4); Jinning Press (R5).
+- Stop names follow the spreadsheet.
+- Coordinates come from Google Maps and are unverified, except Liberty (owner-measured, §24).
+- Coordinates withheld (NULL, needs_review): Moti Mahal (R1), Parsodi (R4), Mahindra Colony (R5), Rajiv Nagar (R5). Each is a clearly wrong geocoder point (generic city point or 8-14 km off the corridor).
+- The sheet's distance columns are NOT used: in 41 of 82 legs the straight-line distance exceeds the stated road distance. distance_from_origin_m stays NULL until route geometry exists.
+- R5 stop 2 name: [pending owner decision: "University Library" or "college of Agriculture Nagpur Library"].
+- Superseded: the 94 / 92 / 30-coordinate counts in §23 and §24, and the withheld-stop list in §24 (Sahara City, Balaji Nagar, Sai Mandir and University Library now have usable data or are removed).
+- Routes 3 and 6 are still not supplied.
+
+## 27. Architecture diagram (confirmed by the project owner, 2026-12-12)
+
+This diagram supersedes the first open question in section 25: the driver app is React + Capacitor, not a fully native Android app. The Passenger app is also React + Capacitor. Still open for Phase 3: the Capacitor plugins for background GPS and for SQLite, and whether the existing Socket.IO server is acceptable as the WebSocket layer.
+
+```mermaid
+flowchart TB
+  D["Driver App<br/>React + Capacitor"] --> S[("SQLite<br/>Offline GPS records")]
+  S -->|GPS sync| B["Backend Server<br/>API + WebSocket"]
+  B --> DB[("Central Database<br/>Permanent storage")]
+  B -->|Live updates| I[("IndexedDB<br/>Offline routes and stops")]
+  I --> P["Passenger App<br/>React + Capacitor"]
+```
+
+## 28. Route geometry decision (2026-12-12)
+
+- No road geometry (GPX, GeoJSON or KML) is available for R1, R2, R4 or R5.
+- The route_shapes table stays empty. A line made by joining stop coordinates is not verified road geometry, and the provisional ETA treats a stored shape as higher-confidence input, so we do not store one.
+- If the passenger map needs a line, the app may draw straight segments between consecutive stops at display time, labelled approximate. Nothing is saved to the database.
+- The ETA model comes from another team member and was trained on docs/data/new_routes_spreadsheet.xlsx. How it takes distances and coordinates is settled when it is integrated.
+
+## 29. Coordinates stay as in the spreadsheet (2026-12-12)
+
+- The ETA model was trained on docs/data/new_routes_spreadsheet.xlsx. To avoid changing what it sees, stop coordinates are not corrected. They stay exactly as in the spreadsheet.
+- Exceptions already in the data: the Liberty stop (owner-measured; the sheet's R2 Liberty Square point was about 1.9 km away) and the four withheld stops (no coordinates, section 26).
+- Open question for the ETA model owner: does the model read stop coordinates, or only the distance columns and stop order? If it does not use coordinates, corrections are safe and the review checklist (coordinate_review.xlsx, kept outside the repo) can be done later.
+- Known cost: a few stops may appear slightly off on the passenger map.
+
+## 30. ETA model interface (2026-12-13; supersedes section 29)
+
+- Rule from the ETA model owner: only the lat and lon values of the spreadsheet may be changed. Stop names, stop numbers, stop order, route numbers and the distance columns stay exactly as in docs/data/new_routes_spreadsheet.xlsx.
+- The model does not receive coordinates, so correcting lat and lon does not change what it sees. The coordinate review (coordinate_review.xlsx, kept outside the repo) may go ahead.
+- The ETA model is a separate Python (FastAPI) service: POST http://127.0.0.1:8000/predict_eta. Request schema from the model owner's screenshot (the example values are random; only the field names and types matter):
+
+```json
+{
+  "route_id": 4,
+  "next_stop_name": "Dhantoli",
+  "distance_to_next_stop": 2.1,
+  "average_speed": 14,
+  "current_speed_kmh": 12,
+  "traffic_level": "normal",
+  "hour_of_day": 11,
+  "minute_of_day": 35,
+  "day_of_week": 0,
+  "stop_dwell_time": 120,
+  "next_stop_seq": 4
+}
+```
+
+- Response: {"ETA": "5.308 Minutes"}. The value is text, so the backend must read the number out of it.
+- Training data was generated by a simulator (confirmed by the model owner). Any ETA accuracy claim must say so, and Phase 6 measurements must use simulator runs the model was not trained on.
+- Field meanings (model owner's detailed answers): traffic_level is low, normal or peak, lowercase. day_of_week is 0 = Monday to 6 = Sunday. minute_of_day is minutes since midnight (0 to 1439). average_speed is km/h over the last 5 minutes (0 at the start of a trip). stop_dwell_time is seconds at the current or last stop (about 15 low, 22 normal, 30 peak traffic; maximum 180; 0 at the start of a trip). distance_to_next_stop is km along the route from the bus position to the next stop.
+- Confirmed by the model owner (2026-12-13): only POST /predict_eta exists, and it is used for the next stop and for a stop 2 or 3 stops ahead. (Assumption to verify with one test call: for a later stop, next_stop_name, next_stop_seq and distance_to_next_stop describe the target stop, with the total distance along the route to it.) traffic_level is computed from the clock in India time: peak is 09:30 to 11:30 and 17:30 to 19:00, Monday to Friday only; low is 21:00 to 07:00; normal is everything else, including all day on weekends. average_speed is the bus real speed over the last 5 minutes in km/h (distance covered divided by 5 minutes, including stops); send 0 at the start of a trip, and with no GPS history use 17 at peak, 21 in normal traffic and 28 in low traffic. The model never uses stop names; trim names before sending (for example "Chinchbhavan" without the trailing space).
+- Integration notes: compute the time fields in Asia/Kolkata. JavaScript getDay() has 0 = Sunday, so convert with (getDay() + 6) % 7. Keep the backend fallback ETA for when the ETA service is not reachable. The four stops without coordinates have no computed distance; use the sheet leg distance. Buses run 06:00 to 22:00.
+
+
+##31.
+
+- ETA distances: the model's distance inputs use the spreadsheet's cumulative distance column (stored as route_stops.distance_from_origin_m, in metres), scaled by the bus's GPS progress within each leg. These distances are approximate and not road-verified: in 41 of 82 legs the straight line between stops is longer than the stated distance. Any ETA accuracy claim must say it was measured on simulator data.
+- Supersedes: "distance_from_origin_m stays NULL" in section 26.

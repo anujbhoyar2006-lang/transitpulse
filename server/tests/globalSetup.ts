@@ -2,9 +2,16 @@ import 'dotenv/config';
 
 import pg from 'pg';
 
-const TEST_URL = process.env.TEST_DATABASE_URL ?? 'postgres://transitpulse:transitpulse@127.0.0.1:5432/transitpulse_test';
+const TEST_URL = process.env.TEST_DATABASE_URL;
+
 
 export default async function setup() {
+
+  if (!TEST_URL) {
+  throw new Error('TEST_DATABASE_URL is required to run tests');
+}
+
+
   // Safety: this script DROPs the public schema. Only ever run it against a database named *_test.
   if (!/\/[^/?]*_test(\?|$)/.test(TEST_URL)) throw new Error(`Refusing to reset non-test database: ${TEST_URL}`);
   process.env.DATABASE_URL = TEST_URL; // must be set before the app modules (and dotenv) are imported

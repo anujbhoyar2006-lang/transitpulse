@@ -5,7 +5,7 @@ import type pg from 'pg';
 import { hashPassword } from '../src/modules/auth/auth.service.js';
 import { haversineM } from '../src/shared/geo.js';
 
-interface RawStop { seq: number; name: string; lat: number | null; lon: number | null; osmMatch: string | null }
+interface RawStop { seq: number; name: string; lat: number | null; lon: number | null; osmMatch: string | null; distFromStartKm?: number | null }
 const dataFile = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 'data/routes.json');
 
 const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
@@ -18,10 +18,10 @@ const SEPARATE_PER_ROUTE = new Set(['rajiv nagar']);
 
 /** Geocoder matches that are implausible against the route geometry: imported WITHOUT a location, flagged for review. */
 const SUSPECT_COORDS: Record<string, string> = {
-  'R5|balaji nagar': 'OSM match is ~9 km east of the Hingna-bound corridor (matched a school in Jawahar Nagar)',
-  'R4|sahara city': 'OSM match is a generic city-level point, ~6 km from the previous stop',
-  'R4|sai mandir': 'OSM match is ~5 km south of the Wardha Road corridor, causing a route reversal back to Jaiprakash Nagar',
-  'R5|university library': 'OSM match is ~4.7 km NW on Seminary Hills, causing a sharp route reversal back to North Ambazari Road',
+  'R1|moti mahal': 'Geocoder returned a generic city-level point, 1.7-2.3 km from both neighbouring stops',
+  'R4|parsodi': 'Geocoded point is ~9 km off the corridor between Khapri Phata and Empress Place',
+  'R5|mahindra colony': 'Geocoded point is ~14 km east of the Hingna corridor',
+  'R5|rajiv nagar': 'Geocoded point duplicates the R4 Somalwada stop, ~8 km from its Hingna Road neighbours',
 };
 
 export interface SeedReport { routes: number; stops: number; routeStops: number; withCoords: number; warnings: string[] }
@@ -34,7 +34,7 @@ export async function seedReference(db: pg.Pool | pg.PoolClient, source = dataFi
   let routeStopsCount = 0;
 
   for (const [code, stops] of Object.entries(data)) {
-    const resolved: { seq: number; stopId: string }[] = [];
+       const resolved: { seq: number; stopId: string; distM: number | null }[] = [];
     for (const s of stops.sort((a, b) => a.seq - b.seq)) {
       let key = ALIASES[norm(s.name)] ?? norm(s.name);
       const suspect = SUSPECT_COORDS[`${code}|${norm(s.name)}`];
@@ -72,7 +72,7 @@ export async function seedReference(db: pg.Pool | pg.PoolClient, source = dataFi
       await db.query(
         `INSERT INTO stop_name_variants (stop_id, source_name, source, verification_status)
          VALUES ($1,$2,$3,'unverified') ON CONFLICT DO NOTHING`, [id, s.name, `routes.xlsx ${code}${s.osmMatch ? ' (OSM geocoded)' : ''}`]);
-      resolved.push({ seq: s.seq, stopId: id! });
+           resolved.push({ seq: s.seq, stopId: id!, distM: s.distFromStartKm == null ? null : Math.round(s.distFromStartKm * 1000) });
     }
 
     // Sequence sanity: must be exactly 1..n
@@ -89,11 +89,11 @@ export async function seedReference(db: pg.Pool | pg.PoolClient, source = dataFi
        RETURNING id`, [code, `Route ${routeNo}: ${first.name} → ${last.name}`, originId, destId]);
     const routeId = rr.rows[0].id;
     await db.query('DELETE FROM route_stops WHERE route_id = $1', [routeId]);
-    // distance_from_origin_m left NULL on purpose: the sheet's cumulative distances are placeholders (mostly 0).
+        // distance_from_origin_m comes from the final sheet's cumulative column (SCOPE s31): approximate, not road-verified.
     await db.query(
-      `INSERT INTO route_stops (route_id, stop_sequence, stop_id)
-       SELECT $1, sq, sid FROM unnest($2::int[], $3::uuid[]) AS u(sq, sid)`,
-      [routeId, resolved.map((r) => r.seq), resolved.map((r) => r.stopId)]);
+      `INSERT INTO route_stops (route_id, stop_sequence, stop_id, distance_from_origin_m)
+       SELECT $1, sq, sid, dm FROM unnest($2::int[], $3::uuid[], $4::int[]) AS u(sq, sid, dm)`,
+      [routeId, resolved.map((r) => r.seq), resolved.map((r) => r.stopId), resolved.map((r) => r.distM)]);
     routeStopsCount += resolved.length;
 
     // Integrity: route endpoints must equal first/last route_stops rows.
